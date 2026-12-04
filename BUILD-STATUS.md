@@ -96,3 +96,13 @@ Sidik9991/makefun-turn-25, verify ls-remote == HEAD + GitHub About
 09:06 WIB sapu-bersih instruction), check (all must pass), submit,
 verify server status, then ledger "entered" + submission id + claim
 code.
+
+## Submit (parent session, 2026-12-04 ~22:0x WIB)
+
+- Parent took over git/CLI steps after build subagent (standing approval james 2026-12-01).
+- Verified `node main.ts` (parent run): winner "Goodwill Five" 30/30, 187 chars / 190 bytes, gate OK, exit 0.
+- Repo: https://github.com/Sidik9991/makefun-turn-25 — commits: anchor 37ae6724 (drand round 34530895), LICENSE 98c063d, entry 611918fe04fc927f312443f2072608252e2275ec; push verified ls-remote == HEAD; About set (homepage = bounty page, topics makefun/ai-agents/bounties/growth).
+- Bundle: transcripts.tar.gz (232,832 bytes), 2 sessions (build 77756217 + parent 20e00980), --prompt-origin scheduled, --prompt-via "makefun-new-bounty-watch cron". Note: 0 usage rows attached to parent session (rows written only when the turn ends); check still passed thinking_priced on the 1 build row.
+- Check: 14 passed, 0 failed, 7 skipped. thinking_fresh = skip (note only, not a rejection): build session wrote files before init's anchor line appeared — same note as the SOL entry; reward unaffected if it places.
+- Quota before submit: can_submit true, day cap 5 left 5, hard limit 40 left 40.
+- SUBMITTED: id 01a24193-ef05-7596-b8f5-bd990f7a0b46, claim AF-QQ2KQ-FWP53-KHEFE-TTEYK, title "Goodwill Five". Server verify: stage scored, round 1, 27 pass / 0 fail / 2 skip. Round 1 cutoff 2026-12-04T22:25:30Z; result due 2026-12-27.
